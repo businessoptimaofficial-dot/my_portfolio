@@ -1,0 +1,991 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nishikanta Nayak — DevOps Engineer Portfolio</title>
+  <meta name="description" content="DevOps Engineer with 3.7+ years of experience automating AWS cloud infrastructure, Kubernetes (EKS), ArgoCD GitOps, Terraform IaC, and DevSecOps CI/CD pipelines.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    /** @type {import('tailwindcss').Config} */
+    globalThis.tailwind = globalThis.tailwind || {};
+    globalThis.tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'success': '#15803D',
+            'warning': '#B45309',
+            'light-primary': '#B91C1C',
+            'light-on-primary': '#FFFFFF',
+            'light-primary-container': '#FEE2E2',
+            'light-on-primary-container': '#7F1D1D',
+            'light-secondary': '#0369A1',
+            'light-on-secondary': '#FFFFFF',
+            'light-secondary-container': '#E0F2FE',
+            'light-on-secondary-container': '#0C4A6E',
+            'light-tertiary': '#0F766E',
+            'light-on-tertiary': '#FFFFFF',
+            'light-tertiary-container': '#CCFBF1',
+            'light-on-tertiary-container': '#134E4A',
+            'light-error': '#DC2626',
+            'light-on-error': '#FFFFFF',
+            'light-error-container': '#FEE2E2',
+            'light-on-error-container': '#7F1D1D',
+            'light-background': '#EEF4FB',
+            'light-on-background': '#18181B',
+            'light-surface': '#EEF4FB',
+            'light-surface-container-lowest': '#FFFFFF',
+            'light-surface-container-low': '#F1F5F9',
+            'light-surface-container': '#E2E8F0',
+            'light-surface-container-high': '#CBD5E1',
+            'light-on-surface': '#18181B',
+            'light-on-surface-variant': '#475569',
+            'light-outline': '#64748B',
+            'light-outline-variant': '#CBD5E1',
+            'light-inverse-surface': '#18181B',
+            'light-inverse-on-surface': '#FAFAFA',
+          },
+          borderRadius: {
+            'sm': '4px',
+            'DEFAULT': '8px',
+            'md': '12px',
+            'lg': '16px',
+            'xl': '20px',
+            'full': '9999px',
+          },
+          spacing: {
+            'gutter-xs': '4px',
+            'gutter-sm': '8px',
+            'gutter-md': '16px',
+            'gutter-lg': '24px',
+            'gutter-xl': '32px',
+            'section': '64px',
+            'page-margin': '24px',
+          },
+          fontFamily: {
+            'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+            'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+            'title': ['"DM Sans"', 'sans-serif'],
+            'body': ['"DM Sans"', 'sans-serif'],
+            'label': ['"IBM Plex Mono"', 'monospace'],
+          },
+          fontSize: {
+            'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1.2px', fontWeight: '800' }],
+            'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '800' }],
+            'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.8px', fontWeight: '700' }],
+            'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '700' }],
+            'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+            'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+            'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+            'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+            'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+            'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+            'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '500' }],
+          },
+          transitionDuration: {
+            'state-change': '150ms',
+            'surface-enter': '240ms',
+          },
+        },
+      },
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="tech-canvas text-light-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container">
+
+  <!-- Decorative Technical Circuit & Constellation Background Layer -->
+  <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden" aria-hidden="true">
+    <svg class="w-full h-full opacity-55" viewBox="0 0 1440 900" fill="none" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <linearGradient id="circuit-grad-1" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#0369A1" stop-opacity="0.28"/>
+          <stop offset="50%" stop-color="#0F766E" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#B91C1C" stop-opacity="0.24"/>
+        </linearGradient>
+        <linearGradient id="circuit-grad-2" x1="100%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stop-color="#6366F1" stop-opacity="0.24"/>
+          <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0.18"/>
+        </linearGradient>
+      </defs>
+      <!-- Top-left technical circuit trace -->
+      <path d="M-20 130 H140 L185 175 H340 L370 145 H480" stroke="url(#circuit-grad-1)" stroke-width="1.5"/>
+      <circle cx="140" cy="130" r="3.5" fill="#0369A1" fill-opacity="0.35"/>
+      <circle cx="340" cy="175" r="3.5" fill="#0F766E" fill-opacity="0.35"/>
+      <circle cx="480" cy="145" r="4" fill="#B91C1C" fill-opacity="0.35"/>
+      <!-- Top-right cluster nodes -->
+      <path d="M1040 70 H1180 L1230 120 H1460" stroke="url(#circuit-grad-2)" stroke-width="1.5" class="svg-flow-line"/>
+      <path d="M1120 70 V210 L1165 255 H1320" stroke="url(#circuit-grad-1)" stroke-width="1.25"/>
+      <circle cx="1120" cy="70" r="4" fill="#6366F1" fill-opacity="0.35"/>
+      <circle cx="1230" cy="120" r="4" fill="#0EA5E9" fill-opacity="0.35"/>
+      <circle cx="1320" cy="255" r="3.5" fill="#0F766E" fill-opacity="0.35"/>
+      <!-- Bottom-left & bottom-right traces -->
+      <path d="M-10 740 H160 L215 685 H390" stroke="url(#circuit-grad-2)" stroke-width="1.5"/>
+      <circle cx="215" cy="685" r="4" fill="#0369A1" fill-opacity="0.3"/>
+      <circle cx="390" cy="685" r="3.5" fill="#B91C1C" fill-opacity="0.3"/>
+      <path d="M1080 810 H1220 L1265 765 H1450" stroke="url(#circuit-grad-1)" stroke-width="1.5" class="svg-flow-line"/>
+      <circle cx="1220" cy="810" r="4" fill="#0F766E" fill-opacity="0.35"/>
+    </svg>
+  </div>
+
+  <div class="relative z-10 min-h-screen flex flex-col">
+
+    <!-- Top Navigation -->
+    <header class="sticky top-0 z-30 tech-header border-b border-light-outline-variant/80">
+      <div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+        <a href="#top" class="inline-flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-lg">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-gradient-to-br from-light-primary to-rose-700 text-light-on-primary font-headline text-label-lg shadow-sm" data-design-text-token="label-lg">NN</span>
+          <div class="flex flex-col">
+            <span class="font-headline text-label-lg text-light-on-surface leading-tight" data-design-text-token="label-lg">Nishikanta Nayak</span>
+            <span class="font-label text-label-sm text-light-secondary leading-tight" data-design-text-token="label-sm">DevOps &amp; SRE</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="#impact" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Impact</a>
+          <a href="#skills" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Skills</a>
+          <a href="#projects" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Projects</a>
+          <a href="#experience" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Experience</a>
+          <a href="#contact" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="https://www.linkedin.com/in/nishikanta-nayak-b8088622a" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="hidden sm:inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-white/85 text-light-on-surface border border-light-outline-variant font-body text-label-lg hover:bg-light-secondary-container/60 hover:border-light-secondary/40 transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">LinkedIn</span>
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">open_in_new</span>
+          </a>
+          <button type="button" data-copy-email data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-gradient-to-r from-light-primary to-rose-700 text-light-on-primary font-body text-label-lg shadow-sm hover:opacity-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-all duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">mail</span>
+            <span data-design-text-token="label-lg" class="copy-email-label">Copy Email</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Asymmetric Hero -->
+      <section class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin pt-gutter-xl pb-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 flex flex-col items-start gap-gutter-lg">
+            <!-- Status Chip -->
+            <span data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-xs px-3 py-1.5 rounded-full bg-light-tertiary-container/90 border border-teal-300/60 text-light-on-tertiary-container font-label text-label-md shadow-sm">
+              <span class="w-2 h-2 rounded-full bg-emerald-600 status-pulse" aria-hidden="true"></span>
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">verified</span>
+              <span data-design-text-token="label-md">Bhubaneswar, India · Open to DevOps &amp; SRE Roles</span>
+            </span>
+
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
+              Automating Cloud Infrastructure &amp; <span class="bg-gradient-to-r from-light-primary via-light-secondary to-light-tertiary bg-clip-text text-transparent">GitOps at Scale.</span>
+            </h1>
+
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">
+              DevOps Engineer with 3.7 years of hands-on experience designing CI/CD pipelines, Kubernetes (EKS) microservice deployments, and Terraform infrastructure on AWS—delivering ~50% cloud cost savings with DevSecOps gates and SRE observability.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <a href="#projects" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-gradient-to-r from-light-primary to-rose-700 text-light-on-primary font-body text-label-lg shadow-md shadow-rose-900/15 hover:opacity-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-all duration-state-change">
+                <span data-design-text-token="label-lg">Explore 6 Key Projects</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_downward</span>
+              </a>
+              <a href="#experience" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-white/85 text-light-on-surface border border-light-outline-variant font-body text-label-lg hover:bg-light-secondary-container/60 hover:border-light-secondary/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">View Experience</span>
+              </a>
+            </div>
+
+            <!-- Live Pipeline Telemetry Strip -->
+            <div class="w-full max-w-xl grid grid-cols-3 gap-gutter-sm pt-gutter-xs">
+              <div class="tech-card rounded-lg border border-sky-200/80 px-3 py-2 flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-sky-600 shrink-0"></span>
+                <div class="min-w-0">
+                  <div class="font-label text-[10px] text-light-on-surface-variant uppercase">GitOps Sync</div>
+                  <div class="font-label text-label-sm text-light-secondary truncate">ArgoCD · Healthy</div>
+                </div>
+              </div>
+              <div class="tech-card rounded-lg border border-teal-200/80 px-3 py-2 flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-teal-600 shrink-0"></span>
+                <div class="min-w-0">
+                  <div class="font-label text-[10px] text-light-on-surface-variant uppercase">Security Gates</div>
+                  <div class="font-label text-label-sm text-light-tertiary truncate">Sonar + Trivy</div>
+                </div>
+              </div>
+              <div class="tech-card rounded-lg border border-rose-200/80 px-3 py-2 flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-rose-600 shrink-0"></span>
+                <div class="min-w-0">
+                  <div class="font-label text-[10px] text-light-on-surface-variant uppercase">FinOps Impact</div>
+                  <div class="font-label text-label-sm text-light-primary truncate">~50% EC2 Saved</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Architectural Blueprint Card -->
+          <div class="lg:col-span-5 hero-diagram-glow">
+            <figure class="relative z-10 tech-card border border-sky-200/90 rounded-xl overflow-hidden">
+              <!-- Terminal / Telemetry Top Bar -->
+              <div class="px-gutter-md py-2.5 bg-slate-900 text-slate-100 flex items-center justify-between border-b border-slate-800">
+                <div class="flex items-center gap-1.5">
+                  <span class="w-2.5 h-2.5 rounded-full bg-rose-500"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+                  <span class="ml-2 font-label text-[11px] text-slate-300">eks-gitops-topology.svg</span>
+                </div>
+                <span class="inline-flex items-center gap-1.5 font-label text-[11px] text-emerald-400">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 status-pulse"></span>
+                  ap-south-1
+                </span>
+              </div>
+              <div class="bg-white/95 p-2">
+                <img src="images/image_1.png" alt="Architectural blueprint illustration of cloud infrastructure nodes, Kubernetes clusters, and CI/CD pipelines" class="w-full aspect-[4/3] object-cover rounded-lg">
+              </div>
+              <figcaption class="px-gutter-lg py-gutter-md border-t border-light-outline-variant/80 flex items-center justify-between gap-gutter-sm bg-gradient-to-r from-sky-50/90 via-white/90 to-teal-50/90">
+                <span class="font-label text-label-md text-light-secondary font-medium" data-design-text-token="label-md">AWS · EKS · ARGOCD · TERRAFORM</span>
+                <span class="px-2.5 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm tabular-nums" data-design-text-token="label-sm">3.7 YRS EXP</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Impact Strip -->
+      <section id="impact" class="tech-band-cool border-y border-sky-200/70 py-gutter-xl">
+        <div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
+
+            <!-- Impact 1 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="tech-card h-full border border-rose-200/80 rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-sm relative overflow-hidden">
+              <div class="h-1 w-full bg-gradient-to-r from-light-primary to-amber-500 absolute top-0 left-0"></div>
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-md text-light-secondary uppercase" data-design-text-token="label-md">Experience</span>
+                <!-- Mini Bar Velocity SVG -->
+                <svg width="42" height="22" viewBox="0 0 42 22" fill="none" aria-hidden="true">
+                  <rect x="2" y="13" width="6" height="7" rx="1.5" fill="#FECACA"/>
+                  <rect x="11" y="9" width="6" height="11" rx="1.5" fill="#FCA5A5"/>
+                  <rect x="20" y="5" width="6" height="15" rx="1.5" fill="#EF4444"/>
+                  <rect x="29" y="2" width="6" height="18" rx="1.5" fill="#B91C1C"/>
+                </svg>
+              </div>
+              <div>
+                <p class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary tabular-nums" data-design-text-token="headline-lg">3.7+ Yrs</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant mt-1" data-design-text-token="body-sm">Production CI/CD, IaC &amp; Kubernetes across 3 engineering teams.</p>
+              </div>
+            </article>
+
+            <!-- Impact 2 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="tech-card h-full border border-sky-200/80 rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-sm relative overflow-hidden">
+              <div class="h-1 w-full bg-gradient-to-r from-sky-500 to-indigo-500 absolute top-0 left-0"></div>
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-md text-light-secondary uppercase" data-design-text-token="label-md">Cost Efficiency</span>
+                <!-- Mini FinOps Cost Drop SVG -->
+                <svg width="44" height="22" viewBox="0 0 44 22" fill="none" aria-hidden="true">
+                  <path d="M2 5 L14 6 L24 14 L38 17" stroke="#0369A1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle cx="38" cy="17" r="3" fill="#B91C1C"/>
+                </svg>
+              </div>
+              <div>
+                <p class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary tabular-nums" data-design-text-token="headline-lg">~50% Saved</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant mt-1" data-design-text-token="body-sm">Eliminated idle dev/QA EC2 spend via Lambda &amp; EventBridge.</p>
+              </div>
+            </article>
+
+            <!-- Impact 3 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="tech-card h-full border border-teal-200/80 rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-sm relative overflow-hidden">
+              <div class="h-1 w-full bg-gradient-to-r from-teal-500 to-emerald-500 absolute top-0 left-0"></div>
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-md text-light-secondary uppercase" data-design-text-token="label-md">Security &amp; SRE</span>
+                <!-- Mini Shield Lock SVG -->
+                <svg width="26" height="24" viewBox="0 0 26 24" fill="none" aria-hidden="true">
+                  <path d="M13 2L4 5.5V11.5C4 16.8 7.8 21.4 13 22.8C18.2 21.4 22 16.8 22 11.5V5.5L13 2Z" fill="#CCFBF1" stroke="#0F766E" stroke-width="1.8"/>
+                  <path d="M9.5 12L12 14.5L16.8 9.5" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div>
+                <p class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">Zero-Trust</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant mt-1" data-design-text-token="body-sm">SonarQube, Trivy, Infisical secrets &amp; Prometheus/Grafana SLOs.</p>
+              </div>
+            </article>
+
+            <!-- Impact 4 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="tech-card h-full border border-indigo-200/80 rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-sm relative overflow-hidden">
+              <div class="h-1 w-full bg-gradient-to-r from-indigo-500 to-sky-500 absolute top-0 left-0"></div>
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-md text-light-secondary uppercase" data-design-text-token="label-md">Workloads</span>
+                <!-- Mini K8s Pod Cluster SVG -->
+                <svg width="30" height="24" viewBox="0 0 30 24" fill="none" aria-hidden="true">
+                  <rect x="2" y="3" width="10" height="8" rx="2" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.5"/>
+                  <rect x="18" y="3" width="10" height="8" rx="2" fill="#E0E7FF" stroke="#4F46E5" stroke-width="1.5"/>
+                  <rect x="10" y="14" width="10" height="8" rx="2" fill="#CCFBF1" stroke="#0F766E" stroke-width="1.5"/>
+                  <path d="M12 7H18M7 11V18H10M23 11V18H20" stroke="#64748B" stroke-width="1.2"/>
+                </svg>
+              </div>
+              <div>
+                <p class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">MERN &amp; ML</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant mt-1" data-design-text-token="body-sm">React, Node.js, Python &amp; ML inference services on EKS &amp; ECR.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Core Skills Matrix -->
+      <section id="skills" class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin py-section">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md text-light-primary uppercase" data-design-text-token="label-md">Technical Stack</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Core Infrastructure &amp; Tooling</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-prose" data-design-text-token="body-md">
+              Select a domain to inspect the cloud services, automation frameworks, and observability tools used in production.
+            </p>
+          </div>
+
+          <!-- Decorative Stack Overview Graphic -->
+          <div class="hidden lg:flex items-center gap-3 tech-card px-4 py-2.5 rounded-xl border border-sky-200/80">
+            <svg width="88" height="32" viewBox="0 0 88 32" fill="none" aria-hidden="true">
+              <circle cx="14" cy="16" r="10" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.5"/>
+              <circle cx="44" cy="16" r="10" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.5"/>
+              <circle cx="74" cy="16" r="10" fill="#CCFBF1" stroke="#0F766E" stroke-width="1.5"/>
+              <path d="M24 16H34M54 16H64" stroke="#64748B" stroke-width="1.6" class="svg-flow-line"/>
+              <circle cx="14" cy="16" r="3" fill="#B91C1C"/>
+              <circle cx="44" cy="16" r="3" fill="#0369A1"/>
+              <circle cx="74" cy="16" r="3" fill="#0F766E"/>
+            </svg>
+            <div class="font-label text-[11px] text-light-on-surface-variant leading-snug">
+              <div class="text-light-on-surface font-semibold">IaC → CI/CD → K8s</div>
+              <div>5 Production Domains</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tabs -->
+        <div data-component-id="tabs-with-icon" data-component-type="tabs" data-component-variant="with-icon" class="flex flex-col gap-gutter-lg">
+          <div role="tablist" aria-label="Technical skill domains" class="flex flex-wrap gap-gutter-xs border-b border-light-outline-variant/80 pb-gutter-md">
+            <button role="tab" id="tab-cloud" aria-selected="true" aria-controls="panel-cloud" tabindex="0" class="skill-tab inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-secondary-container text-light-on-secondary-container shadow-sm font-body text-label-lg transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">cloud</span>
+              <span data-design-text-token="label-lg">Cloud &amp; IaC</span>
+            </button>
+            <button role="tab" id="tab-cicd" aria-selected="false" aria-controls="panel-cicd" tabindex="-1" class="skill-tab inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-white/80 border border-light-outline-variant text-light-on-surface-variant hover:bg-light-secondary-container/40 font-body text-label-lg transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">sync_alt</span>
+              <span data-design-text-token="label-lg">CI/CD &amp; GitOps</span>
+            </button>
+            <button role="tab" id="tab-k8s" aria-selected="false" aria-controls="panel-k8s" tabindex="-1" class="skill-tab inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-white/80 border border-light-outline-variant text-light-on-surface-variant hover:bg-light-secondary-container/40 font-body text-label-lg transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">deployed_code</span>
+              <span data-design-text-token="label-lg">Containers &amp; K8s</span>
+            </button>
+            <button role="tab" id="tab-sre" aria-selected="false" aria-controls="panel-sre" tabindex="-1" class="skill-tab inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-white/80 border border-light-outline-variant text-light-on-surface-variant hover:bg-light-secondary-container/40 font-body text-label-lg transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">monitoring</span>
+              <span data-design-text-token="label-lg">Observability &amp; Security</span>
+            </button>
+            <button role="tab" id="tab-data" aria-selected="false" aria-controls="panel-data" tabindex="-1" class="skill-tab inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-white/80 border border-light-outline-variant text-light-on-surface-variant hover:bg-light-secondary-container/40 font-body text-label-lg transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">terminal</span>
+              <span data-design-text-token="label-lg">Scripting &amp; Databases</span>
+            </button>
+          </div>
+
+          <!-- Panel 1: Cloud & IaC -->
+          <div role="tabpanel" id="panel-cloud" aria-labelledby="tab-cloud" tabindex="0" class="skill-panel tech-card border border-sky-200/80 rounded-xl p-gutter-lg md:p-gutter-xl relative overflow-hidden">
+            <div class="h-1 w-full bg-gradient-to-r from-sky-500 via-teal-500 to-indigo-500 absolute top-0 left-0"></div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm">
+                <h3 class="font-title text-title-lg text-light-on-surface flex items-center gap-2" data-design-text-token="title-lg">
+                  <span class="w-2.5 h-2.5 rounded-sm bg-sky-600"></span>
+                  AWS Core &amp; Serverless
+                </h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Compute, serverless automation, networking, and data services.</p>
+                <div class="flex flex-wrap gap-gutter-xs pt-gutter-xs">
+                  <span class="px-3 py-1 rounded-full bg-sky-50 border border-sky-200/70 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">EC2</span>
+                  <span class="px-3 py-1 rounded-full bg-sky-50 border border-sky-200/70 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Lambda</span>
+                  <span class="px-3 py-1 rounded-full bg-sky-50 border border-sky-200/70 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">EventBridge</span>
+                  <span class="px-3 py-1 rounded-full bg-sky-50 border border-sky-200/70 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">API Gateway</span>
+                  <span class="px-3 py-1 rounded-full bg-sky-50 border border-sky-200/70 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">S3 &amp; Glue</span>
+                  <span class="px-3 py-1 rounded-full bg-sky-50 border border-sky-200/70 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">VPC &amp; Route 53</span>
+                  <span class="px-3 py-1 rounded-full bg-sky-50 border border-sky-200/70 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">ELB / SNS / SQS</span>
+                </div>
+              </div>
+              <div class="flex flex-col gap-gutter-sm">
+                <h3 class="font-title text-title-lg text-light-on-surface flex items-center gap-2" data-design-text-token="title-lg">
+                  <span class="w-2.5 h-2.5 rounded-sm bg-light-primary"></span>
+                  Infrastructure as Code
+                </h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Repeatable, versioned cloud provisioning.</p>
+                <div class="flex flex-wrap gap-gutter-xs pt-gutter-xs">
+                  <span class="px-3 py-1 rounded-full bg-light-primary-container font-label text-label-md text-light-on-primary-container" data-design-text-token="label-md">Terraform</span>
+                  <span class="px-3 py-1 rounded-full bg-slate-100 border border-slate-200 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">AWS CloudFormation</span>
+                </div>
+              </div>
+              <div class="flex flex-col gap-gutter-sm">
+                <h3 class="font-title text-title-lg text-light-on-surface flex items-center gap-2" data-design-text-token="title-lg">
+                  <span class="w-2.5 h-2.5 rounded-sm bg-light-tertiary"></span>
+                  Multi-Cloud
+                </h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Secondary cloud environments and foundational platforms.</p>
+                <div class="flex flex-wrap gap-gutter-xs pt-gutter-xs">
+                  <span class="px-3 py-1 rounded-full bg-teal-50 border border-teal-200/70 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Utho Cloud</span>
+                  <span class="px-3 py-1 rounded-full bg-teal-50 border border-teal-200/70 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Microsoft Azure</span>
+                  <span class="px-3 py-1 rounded-full bg-teal-50 border border-teal-200/70 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Google Cloud Platform</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 2: CI/CD & GitOps -->
+          <div role="tabpanel" id="panel-cicd" aria-labelledby="tab-cicd" tabindex="0" hidden class="skill-panel tech-card border border-rose-200/80 rounded-xl p-gutter-lg md:p-gutter-xl relative overflow-hidden">
+            <div class="h-1 w-full bg-gradient-to-r from-light-primary via-amber-500 to-sky-500 absolute top-0 left-0"></div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm">
+                <h3 class="font-title text-title-lg text-light-on-surface flex items-center gap-2" data-design-text-token="title-lg">
+                  <span class="w-2.5 h-2.5 rounded-sm bg-light-primary"></span>
+                  CI/CD Orchestration
+                </h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Automated build, test, and release pipelines for React, Node.js, Python, and ML workloads.</p>
+                <div class="flex flex-wrap gap-gutter-xs pt-gutter-xs">
+                  <span class="px-3 py-1 rounded-full bg-light-primary-container font-label text-label-md text-light-on-primary-container" data-design-text-token="label-md">Jenkins</span>
+                  <span class="px-3 py-1 rounded-full bg-light-primary-container font-label text-label-md text-light-on-primary-container" data-design-text-token="label-md">GitHub Actions</span>
+                  <span class="px-3 py-1 rounded-full bg-slate-100 border border-slate-200 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">GitLab CI/CD</span>
+                  <span class="px-3 py-1 rounded-full bg-slate-100 border border-slate-200 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">AWS CodePipeline</span>
+                  <span class="px-3 py-1 rounded-full bg-slate-100 border border-slate-200 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">AWS CodeBuild</span>
+                  <span class="px-3 py-1 rounded-full bg-slate-100 border border-slate-200 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">AWS CodeDeploy</span>
+                </div>
+              </div>
+              <div class="flex flex-col gap-gutter-sm">
+                <h3 class="font-title text-title-lg text-light-on-surface flex items-center gap-2" data-design-text-token="title-lg">
+                  <span class="w-2.5 h-2.5 rounded-sm bg-light-secondary"></span>
+                  GitOps &amp; Version Control
+                </h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Declarative, auditable continuous delivery and release branching workflows.</p>
+                <div class="flex flex-wrap gap-gutter-xs pt-gutter-xs">
+                  <span class="px-3 py-1 rounded-full bg-light-secondary-container font-label text-label-md text-light-on-secondary-container" data-design-text-token="label-md">ArgoCD</span>
+                  <span class="px-3 py-1 rounded-full bg-sky-50 border border-sky-200/70 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">GitOps</span>
+                  <span class="px-3 py-1 rounded-full bg-sky-50 border border-sky-200/70 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Git / GitHub / Bitbucket</span>
+                  <span class="px-3 py-1 rounded-full bg-sky-50 border border-sky-200/70 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Branching Strategies</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 3: Containers & K8s -->
+          <div role="tabpanel" id="panel-k8s" aria-labelledby="tab-k8s" tabindex="0" hidden class="skill-panel tech-card border border-indigo-200/80 rounded-xl p-gutter-lg md:p-gutter-xl relative overflow-hidden">
+            <div class="h-1 w-full bg-gradient-to-r from-indigo-500 via-sky-500 to-teal-500 absolute top-0 left-0"></div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm">
+                <h3 class="font-title text-title-lg text-light-on-surface flex items-center gap-2" data-design-text-token="title-lg">
+                  <span class="w-2.5 h-2.5 rounded-sm bg-light-secondary"></span>
+                  Orchestration &amp; Registry
+                </h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Containerized microservices and ML model inference clusters.</p>
+                <div class="flex flex-wrap gap-gutter-xs pt-gutter-xs">
+                  <span class="px-3 py-1 rounded-full bg-light-secondary-container font-label text-label-md text-light-on-secondary-container" data-design-text-token="label-md">Kubernetes</span>
+                  <span class="px-3 py-1 rounded-full bg-light-secondary-container font-label text-label-md text-light-on-secondary-container" data-design-text-token="label-md">Amazon EKS</span>
+                  <span class="px-3 py-1 rounded-full bg-indigo-50 border border-indigo-200/70 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Amazon ECS</span>
+                  <span class="px-3 py-1 rounded-full bg-indigo-50 border border-indigo-200/70 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Amazon ECR</span>
+                  <span class="px-3 py-1 rounded-full bg-indigo-50 border border-indigo-200/70 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Docker</span>
+                </div>
+              </div>
+              <div class="flex flex-col gap-gutter-sm">
+                <h3 class="font-title text-title-lg text-light-on-surface flex items-center gap-2" data-design-text-token="title-lg">
+                  <span class="w-2.5 h-2.5 rounded-sm bg-light-tertiary"></span>
+                  Runtime &amp; Routing
+                </h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Server configuration, reverse proxying, and manifest authoring.</p>
+                <div class="flex flex-wrap gap-gutter-xs pt-gutter-xs">
+                  <span class="px-3 py-1 rounded-full bg-teal-50 border border-teal-200/70 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Kubernetes Manifests (YAML)</span>
+                  <span class="px-3 py-1 rounded-full bg-teal-50 border border-teal-200/70 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Linux (Ubuntu)</span>
+                  <span class="px-3 py-1 rounded-full bg-teal-50 border border-teal-200/70 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Apache Reverse Proxy</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 4: Observability & Security -->
+          <div role="tabpanel" id="panel-sre" aria-labelledby="tab-sre" tabindex="0" hidden class="skill-panel tech-card border border-teal-200/80 rounded-xl p-gutter-lg md:p-gutter-xl relative overflow-hidden">
+            <div class="h-1 w-full bg-gradient-to-r from-teal-500 via-emerald-500 to-rose-500 absolute top-0 left-0"></div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm">
+                <h3 class="font-title text-title-lg text-light-on-surface flex items-center gap-2" data-design-text-token="title-lg">
+                  <span class="w-2.5 h-2.5 rounded-sm bg-light-secondary"></span>
+                  Observability &amp; SRE
+                </h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Proactive alerting, latency tracking, and reliability engineering.</p>
+                <div class="flex flex-wrap gap-gutter-xs pt-gutter-xs">
+                  <span class="px-3 py-1 rounded-full bg-light-secondary-container font-label text-label-md text-light-on-secondary-container" data-design-text-token="label-md">Prometheus</span>
+                  <span class="px-3 py-1 rounded-full bg-light-secondary-container font-label text-label-md text-light-on-secondary-container" data-design-text-token="label-md">Grafana</span>
+                  <span class="px-3 py-1 rounded-full bg-teal-50 border border-teal-200/70 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">AWS CloudWatch &amp; CloudTrail</span>
+                  <span class="px-3 py-1 rounded-full bg-teal-50 border border-teal-200/70 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Datadog</span>
+                  <span class="px-3 py-1 rounded-full bg-teal-50 border border-teal-200/70 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Elastic Stack &amp; Splunk</span>
+                  <span class="px-3 py-1 rounded-full bg-teal-50 border border-teal-200/70 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">SLIs / SLOs &amp; Error Budgets</span>
+                  <span class="px-3 py-1 rounded-full bg-teal-50 border border-teal-200/70 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Auto-Remediation &amp; Auto-Healing</span>
+                </div>
+              </div>
+              <div class="flex flex-col gap-gutter-sm">
+                <h3 class="font-title text-title-lg text-light-on-surface flex items-center gap-2" data-design-text-token="title-lg">
+                  <span class="w-2.5 h-2.5 rounded-sm bg-light-primary"></span>
+                  DevSecOps &amp; Secrets
+                </h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Automated quality gates, container scanning, and centralized secret vaults.</p>
+                <div class="flex flex-wrap gap-gutter-xs pt-gutter-xs">
+                  <span class="px-3 py-1 rounded-full bg-light-primary-container font-label text-label-md text-light-on-primary-container" data-design-text-token="label-md">SonarQube</span>
+                  <span class="px-3 py-1 rounded-full bg-light-primary-container font-label text-label-md text-light-on-primary-container" data-design-text-token="label-md">Trivy</span>
+                  <span class="px-3 py-1 rounded-full bg-slate-100 border border-slate-200 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Infisical</span>
+                  <span class="px-3 py-1 rounded-full bg-slate-100 border border-slate-200 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">AWS IAM &amp; Security Groups</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 5: Scripting & Databases -->
+          <div role="tabpanel" id="panel-data" aria-labelledby="tab-data" tabindex="0" hidden class="skill-panel tech-card border border-amber-200/80 rounded-xl p-gutter-lg md:p-gutter-xl relative overflow-hidden">
+            <div class="h-1 w-full bg-gradient-to-r from-amber-500 via-sky-500 to-teal-500 absolute top-0 left-0"></div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm">
+                <h3 class="font-title text-title-lg text-light-on-surface flex items-center gap-2" data-design-text-token="title-lg">
+                  <span class="w-2.5 h-2.5 rounded-sm bg-amber-600"></span>
+                  Scripting &amp; Automation
+                </h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Operational scripts, scheduled jobs, and configuration formats.</p>
+                <div class="flex flex-wrap gap-gutter-xs pt-gutter-xs">
+                  <span class="px-3 py-1 rounded-full bg-amber-50 border border-amber-200/70 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Python</span>
+                  <span class="px-3 py-1 rounded-full bg-amber-50 border border-amber-200/70 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Shell Scripting</span>
+                  <span class="px-3 py-1 rounded-full bg-amber-50 border border-amber-200/70 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Cron</span>
+                  <span class="px-3 py-1 rounded-full bg-amber-50 border border-amber-200/70 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">YAML &amp; JSON</span>
+                </div>
+              </div>
+              <div class="flex flex-col gap-gutter-sm">
+                <h3 class="font-title text-title-lg text-light-on-surface flex items-center gap-2" data-design-text-token="title-lg">
+                  <span class="w-2.5 h-2.5 rounded-sm bg-light-tertiary"></span>
+                  Databases &amp; Backups
+                </h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Managed and self-hosted relational &amp; NoSQL systems with S3 offsite backups.</p>
+                <div class="flex flex-wrap gap-gutter-xs pt-gutter-xs">
+                  <span class="px-3 py-1 rounded-full bg-teal-50 border border-teal-200/70 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">MongoDB</span>
+                  <span class="px-3 py-1 rounded-full bg-teal-50 border border-teal-200/70 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">PostgreSQL</span>
+                  <span class="px-3 py-1 rounded-full bg-teal-50 border border-teal-200/70 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">MySQL</span>
+                  <span class="px-3 py-1 rounded-full bg-teal-50 border border-teal-200/70 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Amazon RDS</span>
+                  <span class="px-3 py-1 rounded-full bg-teal-50 border border-teal-200/70 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">DynamoDB</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Key Projects Section -->
+      <section id="projects" class="tech-band-warm border-y border-sky-200/70 py-section">
+        <div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg mb-gutter-xl">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-md text-light-primary uppercase" data-design-text-token="label-md">Selected Systems</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Key DevOps &amp; Cloud Projects</h2>
+            </div>
+
+            <!-- Filter Chips -->
+            <div class="flex flex-wrap items-center gap-gutter-xs" role="group" aria-label="Filter projects by category">
+              <button type="button" data-filter="all" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="true" class="project-filter px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary shadow-sm font-label text-label-md transition-colors duration-state-change">
+                <span data-design-text-token="label-md">All (6)</span>
+              </button>
+              <button type="button" data-filter="cicd" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="project-filter px-gutter-md py-2 rounded-full bg-white/80 text-light-on-surface-variant border border-light-outline-variant hover:border-light-secondary hover:text-light-secondary font-label text-label-md transition-colors duration-state-change">
+                <span data-design-text-token="label-md">CI/CD &amp; DevSecOps</span>
+              </button>
+              <button type="button" data-filter="gitops" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="project-filter px-gutter-md py-2 rounded-full bg-white/80 text-light-on-surface-variant border border-light-outline-variant hover:border-light-secondary hover:text-light-secondary font-label text-label-md transition-colors duration-state-change">
+                <span data-design-text-token="label-md">GitOps &amp; MLOps</span>
+              </button>
+              <button type="button" data-filter="cloud" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="project-filter px-gutter-md py-2 rounded-full bg-white/80 text-light-on-surface-variant border border-light-outline-variant hover:border-light-secondary hover:text-light-secondary font-label text-label-md transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Cloud &amp; Automation</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- 2-Column Project Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+
+            <!-- Project 1 -->
+            <article data-category="cicd" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card tech-card h-full border border-rose-200/80 rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <!-- Mini Pipeline Graphic -->
+                <div class="rounded-lg bg-gradient-to-r from-rose-50 via-sky-50 to-teal-50 border border-rose-100 px-3 py-2">
+                  <svg class="w-full h-11" viewBox="0 0 360 44" fill="none" aria-hidden="true">
+                    <rect x="4" y="10" width="54" height="24" rx="6" fill="#FFFFFF" stroke="#B91C1C" stroke-width="1.3"/>
+                    <text x="31" y="25" text-anchor="middle" fill="#7F1D1D" font-family="IBM Plex Mono, monospace" font-size="9" font-weight="600">Jenkins</text>
+                    <path d="M58 22H78" stroke="#64748B" stroke-width="1.5" class="svg-flow-line"/>
+                    <rect x="78" y="10" width="66" height="24" rx="6" fill="#FFFFFF" stroke="#0369A1" stroke-width="1.3"/>
+                    <text x="111" y="25" text-anchor="middle" fill="#0C4A6E" font-family="IBM Plex Mono, monospace" font-size="9" font-weight="600">SonarQube</text>
+                    <path d="M144 22H164" stroke="#64748B" stroke-width="1.5" class="svg-flow-line"/>
+                    <rect x="164" y="10" width="52" height="24" rx="6" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.3"/>
+                    <text x="190" y="25" text-anchor="middle" fill="#134E4A" font-family="IBM Plex Mono, monospace" font-size="9" font-weight="600">Trivy</text>
+                    <path d="M216 22H236" stroke="#64748B" stroke-width="1.5" class="svg-flow-line"/>
+                    <rect x="236" y="10" width="54" height="24" rx="6" fill="#FFFFFF" stroke="#0369A1" stroke-width="1.3"/>
+                    <text x="263" y="25" text-anchor="middle" fill="#0C4A6E" font-family="IBM Plex Mono, monospace" font-size="9" font-weight="600">Docker</text>
+                    <path d="M290 22H308" stroke="#64748B" stroke-width="1.5" class="svg-flow-line"/>
+                    <rect x="308" y="10" width="48" height="24" rx="6" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.3"/>
+                    <text x="332" y="25" text-anchor="middle" fill="#7F1D1D" font-family="IBM Plex Mono, monospace" font-size="9" font-weight="600">ECR</text>
+                  </svg>
+                </div>
+
+                <header class="flex items-start justify-between gap-gutter-sm pt-1">
+                  <div>
+                    <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Automated DevSecOps CI/CD Pipeline</h3>
+                    <p class="font-label text-label-md text-light-secondary mt-1" data-design-text-token="label-md">Jenkins · SonarQube · Trivy · Docker · AWS ECR</p>
+                  </div>
+                  <span class="px-3 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm shrink-0" data-design-text-token="label-sm">Security Gates</span>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Built an end-to-end pipeline for React, Node.js, and Python applications covering automated builds, static code-quality analysis, container image vulnerability scanning, and registry push to AWS ECR.
+                </p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant/70 flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">CI/CD &amp; DevSecOps</span>
+                <span class="font-body text-body-sm text-light-on-surface font-medium" data-design-text-token="body-sm">Faster, safer multi-team releases</span>
+              </footer>
+            </article>
+
+            <!-- Project 2 -->
+            <article data-category="gitops" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card tech-card h-full border border-sky-200/80 rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <!-- Mini GitOps Graphic -->
+                <div class="rounded-lg bg-gradient-to-r from-sky-50 via-indigo-50 to-teal-50 border border-sky-100 px-3 py-2">
+                  <svg class="w-full h-11" viewBox="0 0 360 44" fill="none" aria-hidden="true">
+                    <rect x="6" y="10" width="58" height="24" rx="6" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.3"/>
+                    <text x="35" y="25" text-anchor="middle" fill="#312E81" font-family="IBM Plex Mono, monospace" font-size="9" font-weight="600">Git Repo</text>
+                    <path d="M64 22H106" stroke="#0369A1" stroke-width="1.6" class="svg-flow-line"/>
+                    <rect x="106" y="10" width="66" height="24" rx="6" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.3"/>
+                    <text x="139" y="25" text-anchor="middle" fill="#0C4A6E" font-family="IBM Plex Mono, monospace" font-size="9" font-weight="600">ArgoCD</text>
+                    <path d="M172 22H214" stroke="#0F766E" stroke-width="1.6" class="svg-flow-line"/>
+                    <rect x="214" y="10" width="64" height="24" rx="6" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.3"/>
+                    <text x="246" y="25" text-anchor="middle" fill="#134E4A" font-family="IBM Plex Mono, monospace" font-size="9" font-weight="600">K8s Pods</text>
+                    <path d="M278 22H300" stroke="#64748B" stroke-width="1.5"/>
+                    <rect x="300" y="10" width="54" height="24" rx="6" fill="#FFFFFF" stroke="#0369A1" stroke-width="1.3"/>
+                    <text x="327" y="25" text-anchor="middle" fill="#0C4A6E" font-family="IBM Plex Mono, monospace" font-size="9" font-weight="600">Apache</text>
+                  </svg>
+                </div>
+
+                <header class="flex items-start justify-between gap-gutter-sm pt-1">
+                  <div>
+                    <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Containerized Microservices with GitOps</h3>
+                    <p class="font-label text-label-md text-light-secondary mt-1" data-design-text-token="label-md">Docker · Kubernetes · ArgoCD · Apache · Ubuntu</p>
+                  </div>
+                  <span class="px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm shrink-0" data-design-text-token="label-sm">GitOps</span>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Deployed containerized applications on Ubuntu servers using Docker and Kubernetes with Apache Reverse Proxy routing, adopting ArgoCD for Git-driven, repeatable, and auditable deployments.
+                </p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant/70 flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">GitOps &amp; K8s</span>
+                <span class="font-body text-body-sm text-light-on-surface font-medium" data-design-text-token="body-sm">Declarative cluster sync</span>
+              </footer>
+            </article>
+
+            <!-- Project 3 -->
+            <article data-category="cloud" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card tech-card h-full border border-amber-200/80 rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <!-- Mini FinOps Graphic -->
+                <div class="rounded-lg bg-gradient-to-r from-amber-50 via-rose-50 to-sky-50 border border-amber-100 px-3 py-2">
+                  <svg class="w-full h-11" viewBox="0 0 360 44" fill="none" aria-hidden="true">
+                    <rect x="6" y="10" width="84" height="24" rx="6" fill="#FFFFFF" stroke="#B45309" stroke-width="1.3"/>
+                    <text x="48" y="25" text-anchor="middle" fill="#78350F" font-family="IBM Plex Mono, monospace" font-size="9" font-weight="600">EventBridge</text>
+                    <path d="M90 22H132" stroke="#B45309" stroke-width="1.5" class="svg-flow-line"/>
+                    <rect x="132" y="10" width="76" height="24" rx="6" fill="#FEF3C7" stroke="#B45309" stroke-width="1.3"/>
+                    <text x="170" y="25" text-anchor="middle" fill="#78350F" font-family="IBM Plex Mono, monospace" font-size="9" font-weight="600">AWS Lambda</text>
+                    <path d="M208 22H250" stroke="#0369A1" stroke-width="1.5" class="svg-flow-line"/>
+                    <rect x="250" y="10" width="102" height="24" rx="6" fill="#FFFFFF" stroke="#B91C1C" stroke-width="1.3"/>
+                    <text x="301" y="25" text-anchor="middle" fill="#7F1D1D" font-family="IBM Plex Mono, monospace" font-size="9" font-weight="600">EC2 Start/Stop</text>
+                  </svg>
+                </div>
+
+                <header class="flex items-start justify-between gap-gutter-sm pt-1">
+                  <div>
+                    <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Cloud Cost Optimization</h3>
+                    <p class="font-label text-label-md text-light-secondary mt-1" data-design-text-token="label-md">AWS Lambda · EventBridge Scheduler · EC2</p>
+                  </div>
+                  <span class="px-3 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm tabular-nums shrink-0" data-design-text-token="label-sm">~50% Savings</span>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Designed serverless automation triggered by EventBridge Scheduler to automatically stop and start development and QA EC2 instances on schedule, eliminating idle-time cloud spend without manual intervention.
+                </p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant/70 flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Cloud &amp; FinOps</span>
+                <span class="font-body text-body-sm text-light-primary font-medium tabular-nums" data-design-text-token="body-sm">~50% infra cost reduction</span>
+              </footer>
+            </article>
+
+            <!-- Project 4 -->
+            <article data-category="gitops" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card tech-card h-full border border-indigo-200/80 rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <!-- Mini MLOps Graphic -->
+                <div class="rounded-lg bg-gradient-to-r from-indigo-50 via-sky-50 to-emerald-50 border border-indigo-100 px-3 py-2">
+                  <svg class="w-full h-11" viewBox="0 0 360 44" fill="none" aria-hidden="true">
+                    <rect x="6" y="10" width="66" height="24" rx="6" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.3"/>
+                    <text x="39" y="25" text-anchor="middle" fill="#312E81" font-family="IBM Plex Mono, monospace" font-size="9" font-weight="600">ML Model</text>
+                    <path d="M72 22H98" stroke="#64748B" stroke-width="1.5" class="svg-flow-line"/>
+                    <rect x="98" y="10" width="68" height="24" rx="6" fill="#FFFFFF" stroke="#0369A1" stroke-width="1.3"/>
+                    <text x="132" y="25" text-anchor="middle" fill="#0C4A6E" font-family="IBM Plex Mono, monospace" font-size="9" font-weight="600">ECR Image</text>
+                    <path d="M166 22H192" stroke="#64748B" stroke-width="1.5" class="svg-flow-line"/>
+                    <rect x="192" y="10" width="66" height="24" rx="6" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.3"/>
+                    <text x="225" y="25" text-anchor="middle" fill="#0C4A6E" font-family="IBM Plex Mono, monospace" font-size="9" font-weight="600">EKS Serve</text>
+                    <path d="M258 22H280" stroke="#0F766E" stroke-width="1.5" class="svg-flow-line"/>
+                    <rect x="280" y="10" width="74" height="24" rx="6" fill="#CCFBF1" stroke="#0F766E" stroke-width="1.3"/>
+                    <text x="317" y="25" text-anchor="middle" fill="#134E4A" font-family="IBM Plex Mono, monospace" font-size="9" font-weight="600">Grafana</text>
+                  </svg>
+                </div>
+
+                <header class="flex items-start justify-between gap-gutter-sm pt-1">
+                  <div>
+                    <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">MLOps Pipeline &amp; Model Deployment</h3>
+                    <p class="font-label text-label-md text-light-secondary mt-1" data-design-text-token="label-md">Jenkins · K8s · ArgoCD · ECR · Prometheus · Grafana</p>
+                  </div>
+                  <span class="px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm shrink-0" data-design-text-token="label-sm">MLOps</span>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Containerized Python ML models into versioned ECR images deployed as scalable inference services on Kubernetes via ArgoCD, instrumented with Prometheus and Grafana for latency, health, and rapid rollbacks.
+                </p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant/70 flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">GitOps &amp; Observability</span>
+                <span class="font-body text-body-sm text-light-on-surface font-medium" data-design-text-token="body-sm">Repeatable ML inference</span>
+              </footer>
+            </article>
+
+            <!-- Project 5 -->
+            <article data-category="cloud" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card tech-card h-full border border-teal-200/80 rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <!-- Mini Backup Topology Graphic -->
+                <div class="rounded-lg bg-gradient-to-r from-teal-50 via-emerald-50 to-sky-50 border border-teal-100 px-3 py-2">
+                  <svg class="w-full h-11" viewBox="0 0 360 44" fill="none" aria-hidden="true">
+                    <rect x="6" y="10" width="96" height="24" rx="6" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.3"/>
+                    <text x="54" y="25" text-anchor="middle" fill="#134E4A" font-family="IBM Plex Mono, monospace" font-size="9" font-weight="600">Mongo/PG/MySQL</text>
+                    <path d="M102 22H144" stroke="#0F766E" stroke-width="1.5" class="svg-flow-line"/>
+                    <rect x="144" y="10" width="84" height="24" rx="6" fill="#FFFFFF" stroke="#0369A1" stroke-width="1.3"/>
+                    <text x="186" y="25" text-anchor="middle" fill="#0C4A6E" font-family="IBM Plex Mono, monospace" font-size="9" font-weight="600">Cron + Shell</text>
+                    <path d="M228 22H268" stroke="#0F766E" stroke-width="1.5" class="svg-flow-line"/>
+                    <rect x="268" y="10" width="84" height="24" rx="6" fill="#CCFBF1" stroke="#0F766E" stroke-width="1.3"/>
+                    <text x="310" y="25" text-anchor="middle" fill="#134E4A" font-family="IBM Plex Mono, monospace" font-size="9" font-weight="600">AWS S3 Vault</text>
+                  </svg>
+                </div>
+
+                <header class="flex items-start justify-between gap-gutter-sm pt-1">
+                  <div>
+                    <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Automated Multi-Database Backup System</h3>
+                    <p class="font-label text-label-md text-light-secondary mt-1" data-design-text-token="label-md">Shell · Cron · AWS S3 · MongoDB · PostgreSQL · MySQL</p>
+                  </div>
+                  <span class="px-3 py-1 rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-sm shrink-0" data-design-text-token="label-sm">Reliability</span>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Automated scheduled backups across MongoDB, PostgreSQL, and MySQL instances using shell scripts and cron jobs with encrypted offsite storage in AWS S3 for reliable disaster recovery.
+                </p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant/70 flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Cloud &amp; Automation</span>
+                <span class="font-body text-body-sm text-light-on-surface font-medium" data-design-text-token="body-sm">Offsite S3 recovery</span>
+              </footer>
+            </article>
+
+            <!-- Project 6 -->
+            <article data-category="cicd" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card tech-card h-full border border-rose-200/80 rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <!-- Mini Secrets Vault Graphic -->
+                <div class="rounded-lg bg-gradient-to-r from-rose-50 via-purple-50 to-sky-50 border border-rose-100 px-3 py-2">
+                  <svg class="w-full h-11" viewBox="0 0 360 44" fill="none" aria-hidden="true">
+                    <rect x="6" y="10" width="94" height="24" rx="6" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.3"/>
+                    <text x="53" y="25" text-anchor="middle" fill="#7F1D1D" font-family="IBM Plex Mono, monospace" font-size="9" font-weight="600">Infisical Vault</text>
+                    <path d="M100 22H142" stroke="#B91C1C" stroke-width="1.5" class="svg-flow-line"/>
+                    <rect x="142" y="10" width="94" height="24" rx="6" fill="#FFFFFF" stroke="#6366F1" stroke-width="1.3"/>
+                    <text x="189" y="25" text-anchor="middle" fill="#312E81" font-family="IBM Plex Mono, monospace" font-size="9" font-weight="600">Encrypted Sync</text>
+                    <path d="M236 22H272" stroke="#0369A1" stroke-width="1.5" class="svg-flow-line"/>
+                    <rect x="272" y="10" width="80" height="24" rx="6" fill="#FFFFFF" stroke="#0369A1" stroke-width="1.3"/>
+                    <text x="312" y="25" text-anchor="middle" fill="#0C4A6E" font-family="IBM Plex Mono, monospace" font-size="9" font-weight="600">Dev/QA/Prod</text>
+                  </svg>
+                </div>
+
+                <header class="flex items-start justify-between gap-gutter-sm pt-1">
+                  <div>
+                    <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Centralized Secrets Management</h3>
+                    <p class="font-label text-label-md text-light-secondary mt-1" data-design-text-token="label-md">Infisical · Environment Variables · DevSecOps</p>
+                  </div>
+                  <span class="px-3 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm shrink-0" data-design-text-token="label-sm">Secrets Vault</span>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Implemented Infisical to centrally store, rotate, and inject environment variables and application secrets securely across deployment environments, eliminating plaintext config sprawl.
+                </p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant/70 flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">CI/CD &amp; DevSecOps</span>
+                <span class="font-body text-body-sm text-light-on-surface font-medium" data-design-text-token="body-sm">Unified secret governance</span>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience Timeline & Education -->
+      <section id="experience" class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin py-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+          <!-- Experience Column -->
+          <div class="lg:col-span-8 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-md text-light-primary uppercase" data-design-text-token="label-md">Career History</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Professional Experience</h2>
+            </div>
+
+            <div class="exp-timeline flex flex-col gap-gutter-md">
+              <!-- Role 1 (Expanded by default) -->
+              <div class="sm:pl-12 relative">
+                <span class="hidden sm:flex items-center justify-center w-6 h-6 rounded-full bg-light-primary text-white border-4 border-white shadow-sm absolute left-2 top-6 z-10" aria-hidden="true">
+                  <span class="w-1.5 h-1.5 rounded-full bg-white"></span>
+                </span>
+                <article class="tech-card border border-rose-200/80 rounded-xl p-gutter-lg">
+                  <button type="button" aria-expanded="true" aria-controls="exp-ishvara" class="exp-toggle w-full flex items-start justify-between gap-gutter-md text-left">
+                    <div>
+                      <div class="flex flex-wrap items-center gap-gutter-sm">
+                        <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">DevOps Engineer · Ishvara Tech Consulting Pvt. Ltd.</h3>
+                        <span class="px-2.5 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm" data-design-text-token="label-sm">Current</span>
+                      </div>
+                      <p class="font-label text-label-md text-light-on-surface-variant mt-1 tabular-nums" data-design-text-token="label-md">Sep 2025 – Present · Bhubaneswar</p>
+                    </div>
+                    <span class="material-symbols-outlined text-[22px] text-light-on-surface-variant shrink-0 exp-chevron" aria-hidden="true">expand_less</span>
+                  </button>
+                  <div id="exp-ishvara" class="exp-body mt-gutter-md pt-gutter-md border-t border-light-outline-variant/70">
+                    <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-light-on-surface-variant list-disc pl-5">
+                      <li data-design-text-token="body-md">Design and manage automated CI/CD pipelines for React, Node.js, and Python apps using Jenkins, GitHub Actions, and AWS CodeBuild/CodeDeploy/CodePipeline.</li>
+                      <li data-design-text-token="body-md">Provision AWS &amp; Utho Cloud infrastructure as code with Terraform and CloudFormation; enforce SonarQube and Trivy security gates.</li>
+                      <li data-design-text-token="body-md">Implement ArgoCD GitOps workflows on Docker and Kubernetes (EKS), including containerized ML model inference deployments.</li>
+                      <li data-design-text-token="body-md">Build Prometheus &amp; Grafana observability dashboards and apply SRE practices (SLIs, SLOs, error budgets, auto-remediation).</li>
+                    </ul>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Role 2 -->
+              <div class="sm:pl-12 relative">
+                <span class="hidden sm:flex items-center justify-center w-6 h-6 rounded-full bg-light-secondary text-white border-4 border-white shadow-sm absolute left-2 top-6 z-10" aria-hidden="true">
+                  <span class="w-1.5 h-1.5 rounded-full bg-white"></span>
+                </span>
+                <article class="tech-card border border-sky-200/80 rounded-xl p-gutter-lg">
+                  <button type="button" aria-expanded="false" aria-controls="exp-optima" class="exp-toggle w-full flex items-start justify-between gap-gutter-md text-left">
+                    <div>
+                      <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">DevOps Engineer · Business Optima</h3>
+                      <p class="font-label text-label-md text-light-on-surface-variant mt-1 tabular-nums" data-design-text-token="label-md">Oct 2024 – Sep 2025 · California, USA (Remote)</p>
+                    </div>
+                    <span class="material-symbols-outlined text-[22px] text-light-on-surface-variant shrink-0 exp-chevron" aria-hidden="true">expand_more</span>
+                  </button>
+                  <div id="exp-optima" hidden class="exp-body mt-gutter-md pt-gutter-md border-t border-light-outline-variant/70">
+                    <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-light-on-surface-variant list-disc pl-5">
+                      <li data-design-text-token="body-md">Reduced cloud infrastructure costs by ~50% via AWS Lambda and EventBridge Scheduler automation for dev/QA servers.</li>
+                      <li data-design-text-token="body-md">Built Jenkins CI/CD pipelines and deployed MERN stack applications using Docker and Apache Reverse Proxy.</li>
+                      <li data-design-text-token="body-md">Worked with AWS Lambda, API Gateway, Glue, S3, and implemented Infisical for centralized secrets management.</li>
+                      <li data-design-text-token="body-md">Automated MongoDB, PostgreSQL, and MySQL backups to AWS S3 using shell scripts and cron jobs.</li>
+                    </ul>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Role 3 -->
+              <div class="sm:pl-12 relative">
+                <span class="hidden sm:flex items-center justify-center w-6 h-6 rounded-full bg-light-tertiary text-white border-4 border-white shadow-sm absolute left-2 top-6 z-10" aria-hidden="true">
+                  <span class="w-1.5 h-1.5 rounded-full bg-white"></span>
+                </span>
+                <article class="tech-card border border-teal-200/80 rounded-xl p-gutter-lg">
+                  <button type="button" aria-expanded="false" aria-controls="exp-efreedom" class="exp-toggle w-full flex items-start justify-between gap-gutter-md text-left">
+                    <div>
+                      <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">DevOps Engineer · eFreedom Tech Solutions</h3>
+                      <p class="font-label text-label-md text-light-on-surface-variant mt-1 tabular-nums" data-design-text-token="label-md">Feb 2023 – Aug 2024</p>
+                    </div>
+                    <span class="material-symbols-outlined text-[22px] text-light-on-surface-variant shrink-0 exp-chevron" aria-hidden="true">expand_more</span>
+                  </button>
+                  <div id="exp-efreedom" hidden class="exp-body mt-gutter-md pt-gutter-md border-t border-light-outline-variant/70">
+                    <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-light-on-surface-variant list-disc pl-5">
+                      <li data-design-text-token="body-md">Implemented Docker-based deployments and Jenkins CI/CD automation for Python and Node.js applications.</li>
+                      <li data-design-text-token="body-md">Assisted in cloud infrastructure setup, deployment monitoring, and release workflow improvements with developers.</li>
+                    </ul>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <!-- Education & Training Column -->
+          <aside class="lg:col-span-4 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-md text-light-secondary uppercase" data-design-text-token="label-md">Credentials</span>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Education &amp; Training</h2>
+            </div>
+
+            <article class="tech-card border border-sky-200/80 rounded-xl p-gutter-lg flex flex-col gap-gutter-sm relative overflow-hidden">
+              <div class="h-1 w-full bg-gradient-to-r from-sky-500 to-indigo-500 absolute top-0 left-0"></div>
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-sm text-light-secondary uppercase tabular-nums" data-design-text-token="label-sm">2018 – 2022</span>
+                <span class="material-symbols-outlined text-[20px] text-light-secondary" aria-hidden="true">school</span>
+              </div>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">B.Tech in Mechanical Engineering</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Government College of Engineering, Kalahandi</p>
+            </article>
+
+            <article class="tech-card border border-rose-200/80 rounded-xl p-gutter-lg flex flex-col gap-gutter-sm relative overflow-hidden">
+              <div class="h-1 w-full bg-gradient-to-r from-light-primary to-amber-500 absolute top-0 left-0"></div>
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-sm text-light-primary uppercase" data-design-text-token="label-sm">Certification &amp; Training</span>
+                <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">workspace_premium</span>
+              </div>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">AWS &amp; DevOps Training</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Ethan’s Tech, Pune · Hands-on AWS, Docker, Kubernetes, Terraform, Jenkins &amp; CI/CD automation.</p>
+            </article>
+          </aside>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Contact & Footer -->
+    <footer id="contact" class="tech-band-cool border-t border-sky-200/70 py-section">
+      <div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin">
+        <div class="tech-card border border-sky-200/90 rounded-xl p-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg relative overflow-hidden">
+          <!-- Subtle network mesh accent -->
+          <svg class="absolute right-0 top-0 h-full w-64 opacity-25 pointer-events-none" viewBox="0 0 260 180" fill="none" aria-hidden="true">
+            <circle cx="200" cy="40" r="3" fill="#0369A1"/>
+            <circle cx="150" cy="95" r="3" fill="#0F766E"/>
+            <circle cx="220" cy="130" r="3" fill="#B91C1C"/>
+            <circle cx="110" cy="45" r="2.5" fill="#6366F1"/>
+            <path d="M110 45L200 40L150 95L220 130L200 40M110 45L150 95" stroke="#0369A1" stroke-width="1"/>
+          </svg>
+
+          <div class="relative z-10 flex flex-col gap-gutter-sm max-w-prose">
+            <span class="font-label text-label-md text-light-primary uppercase" data-design-text-token="label-md">Get in Touch</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Let’s build reliable cloud systems together.</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              Based in Bhubaneswar, Odisha, India · +91 7873757504 · nishikantanayak.info@gmail.com
+            </p>
+            <div class="inline-flex items-center gap-2 mt-1 px-3 py-1.5 rounded-lg bg-slate-900 text-slate-100 font-label text-[12px] w-fit">
+              <span class="text-emerald-400">$</span>
+              <span>status: available --role="DevOps / SRE" --region="ap-south-1"</span>
+            </div>
+          </div>
+
+          <div class="relative z-10 flex flex-wrap items-center gap-gutter-sm shrink-0">
+            <button type="button" data-copy-email data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-3 rounded-full bg-gradient-to-r from-light-primary to-rose-700 text-light-on-primary shadow-md shadow-rose-900/15 font-body text-label-lg hover:opacity-95 transition-all duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">content_copy</span>
+              <span data-design-text-token="label-lg" class="copy-email-label">Copy Email</span>
+            </button>
+            <a href="https://www.linkedin.com/in/nishikanta-nayak-b8088622a" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-3 rounded-full bg-white/90 text-light-on-surface border border-light-outline-variant font-body text-label-lg hover:bg-light-secondary-container/60 hover:border-light-secondary/40 transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Connect on LinkedIn</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">open_in_new</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="mt-gutter-xl flex flex-col sm:flex-row items-center justify-between gap-gutter-sm text-light-on-surface-variant">
+          <p class="font-label text-label-sm" data-design-text-token="label-sm">© 2026 Nishikanta Nayak · DevOps Engineer</p>
+          <p class="font-label text-label-sm" data-design-text-token="label-sm">AWS · Kubernetes · Terraform · ArgoCD</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
